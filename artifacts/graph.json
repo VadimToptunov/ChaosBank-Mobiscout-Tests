@@ -1,0 +1,73 @@
+{
+  "entry": 1,
+  "metrics": {
+    "screens": 2,
+    "transitions": 2,
+    "max_depth": 1,
+    "unreachable": 0,
+    "dead_ends": 0,
+    "cycles": 1
+  },
+  "nodes": [
+    {
+      "id": 1,
+      "fingerprint": "338ad6020231a0528f42705e052079bf",
+      "platform": "ios",
+      "toolkit": "native",
+      "element_count": 13,
+      "type_histogram": {
+        "generic": 6,
+        "image": 2,
+        "text": 4,
+        "button": 1
+      },
+      "is_entry": true,
+      "depth": 0
+    },
+    {
+      "id": 2,
+      "fingerprint": "f2e1ad8525e41547cff266a25152ed20",
+      "platform": "ios",
+      "toolkit": "hybrid",
+      "element_count": 28,
+      "type_histogram": {
+        "generic": 24,
+        "button": 1,
+        "text": 1,
+        "webview": 2
+      },
+      "is_entry": false,
+      "depth": 1
+    }
+  ],
+  "edges": [
+    {
+      "src": 1,
+      "dst": 2,
+      "action": "tap",
+      "label": "Log in",
+      "element_type": "button",
+      "locator": "accessibility_id=auth.gate"
+    },
+    {
+      "src": 2,
+      "dst": 1,
+      "action": "tap",
+      "label": "Cancel",
+      "element_type": "button",
+      "locator": "accessibility_id=auth.webCancel"
+    }
+  ],
+  "dead_ends": [],
+  "unreachable": [],
+  "hubs": [
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      2
+    ]
+  ]
+}

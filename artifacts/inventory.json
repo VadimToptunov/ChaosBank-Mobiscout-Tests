@@ -1,0 +1,856 @@
+{
+  "app_package": "VadimToptunov.ChaosBank",
+  "screen_count": 2,
+  "screens": [
+    {
+      "index": 1,
+      "platform": "ios",
+      "toolkit": "native",
+      "fingerprint": "338ad6020231a0528f42705e052079bf",
+      "element_count": 13,
+      "elements": [
+        {
+          "class": "Application",
+          "resource_id": "",
+          "text": "ChaosBank",
+          "content_desc": "ChaosBank",
+          "clickable": false,
+          "bounds": [
+            0,
+            0,
+            402,
+            874
+          ],
+          "type": "generic",
+          "type_confidence": 0.32,
+          "type_source": "heuristic",
+          "locator": {
+            "strategy": "accessibility_id",
+            "value": "ChaosBank"
+          }
+        },
+        {
+          "class": "Window",
+          "resource_id": "",
+          "text": "",
+          "content_desc": "",
+          "clickable": false,
+          "bounds": [
+            0,
+            0,
+            402,
+            874
+          ],
+          "type": "generic",
+          "type_confidence": 0.36,
+          "type_source": "heuristic",
+          "locator": {
+            "strategy": "",
+            "value": ""
+          }
+        },
+        {
+          "class": "Other",
+          "resource_id": "",
+          "text": "",
+          "content_desc": "",
+          "clickable": false,
+          "bounds": [
+            0,
+            0,
+            402,
+            874
+          ],
+          "type": "generic",
+          "type_confidence": 0.36,
+          "type_source": "heuristic",
+          "locator": {
+            "strategy": "",
+            "value": ""
+          }
+        },
+        {
+          "class": "Other",
+          "resource_id": "",
+          "text": "",
+          "content_desc": "",
+          "clickable": false,
+          "bounds": [
+            0,
+            0,
+            402,
+            874
+          ],
+          "type": "generic",
+          "type_confidence": 0.36,
+          "type_source": "heuristic",
+          "locator": {
+            "strategy": "",
+            "value": ""
+          }
+        },
+        {
+          "class": "Other",
+          "resource_id": "",
+          "text": "",
+          "content_desc": "",
+          "clickable": false,
+          "bounds": [
+            0,
+            0,
+            402,
+            874
+          ],
+          "type": "generic",
+          "type_confidence": 0.36,
+          "type_source": "heuristic",
+          "locator": {
+            "strategy": "",
+            "value": ""
+          }
+        },
+        {
+          "class": "Other",
+          "resource_id": "",
+          "text": "",
+          "content_desc": "",
+          "clickable": false,
+          "bounds": [
+            0,
+            0,
+            402,
+            874
+          ],
+          "type": "generic",
+          "type_confidence": 0.36,
+          "type_source": "heuristic",
+          "locator": {
+            "strategy": "",
+            "value": ""
+          }
+        },
+        {
+          "class": "Image",
+          "resource_id": "",
+          "text": "Building",
+          "content_desc": "auth.gate",
+          "clickable": false,
+          "bounds": [
+            177,
+            329,
+            225,
+            376
+          ],
+          "type": "image",
+          "type_confidence": 0.29,
+          "type_source": "heuristic",
+          "locator": {
+            "strategy": "accessibility_id",
+            "value": "auth.gate"
+          }
+        },
+        {
+          "class": "StaticText",
+          "resource_id": "",
+          "text": "ChaosBank",
+          "content_desc": "auth.gate",
+          "clickable": false,
+          "bounds": [
+            126,
+            384,
+            276,
+            419
+          ],
+          "type": "text",
+          "type_confidence": 0.57,
+          "type_source": "heuristic",
+          "locator": {
+            "strategy": "accessibility_id",
+            "value": "auth.gate"
+          }
+        },
+        {
+          "class": "StaticText",
+          "resource_id": "",
+          "text": "Welcome back",
+          "content_desc": "auth.gate",
+          "clickable": false,
+          "bounds": [
+            153,
+            424,
+            249,
+            442
+          ],
+          "type": "text",
+          "type_confidence": 0.58,
+          "type_source": "heuristic",
+          "locator": {
+            "strategy": "accessibility_id",
+            "value": "auth.gate"
+          }
+        },
+        {
+          "class": "Button",
+          "resource_id": "",
+          "text": "Log in",
+          "content_desc": "auth.gate",
+          "clickable": true,
+          "bounds": [
+            24,
+            701,
+            378,
+            751
+          ],
+          "type": "button",
+          "type_confidence": 0.52,
+          "type_source": "heuristic",
+          "locator": {
+            "strategy": "accessibility_id",
+            "value": "auth.gate"
+          }
+        },
+        {
+          "class": "Image",
+          "resource_id": "",
+          "text": "Globe",
+          "content_desc": "globe",
+          "clickable": false,
+          "bounds": [
+            165,
+            717,
+            183,
+            735
+          ],
+          "type": "image",
+          "type_confidence": 0.27,
+          "type_source": "heuristic",
+          "locator": {
+            "strategy": "accessibility_id",
+            "value": "globe"
+          }
+        },
+        {
+          "class": "StaticText",
+          "resource_id": "",
+          "text": "Log in",
+          "content_desc": "Log in",
+          "clickable": false,
+          "bounds": [
+            192,
+            716,
+            238,
+            736
+          ],
+          "type": "text",
+          "type_confidence": 0.3,
+          "type_source": "heuristic",
+          "locator": {
+            "strategy": "accessibility_id",
+            "value": "Log in"
+          }
+        },
+        {
+          "class": "StaticText",
+          "resource_id": "",
+          "text": "Sign in opens a secure web page",
+          "content_desc": "auth.gate",
+          "clickable": false,
+          "bounds": [
+            114,
+            770,
+            288,
+            785
+          ],
+          "type": "text",
+          "type_confidence": 0.59,
+          "type_source": "heuristic",
+          "locator": {
+            "strategy": "accessibility_id",
+            "value": "auth.gate"
+          }
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "platform": "ios",
+      "toolkit": "hybrid",
+      "fingerprint": "f2e1ad8525e41547cff266a25152ed20",
+      "element_count": 28,
+      "elements": [
+        {
+          "class": "Application",
+          "resource_id": "",
+          "text": "ChaosBank",
+          "content_desc": "ChaosBank",
+          "clickable": false,
+          "bounds": [
+            0,
+            0,
+            402,
+            874
+          ],
+          "type": "generic",
+          "type_confidence": 0.32,
+          "type_source": "heuristic",
+          "locator": {
+            "strategy": "accessibility_id",
+            "value": "ChaosBank"
+          }
+        },
+        {
+          "class": "Window",
+          "resource_id": "",
+          "text": "",
+          "content_desc": "",
+          "clickable": false,
+          "bounds": [
+            0,
+            0,
+            402,
+            874
+          ],
+          "type": "generic",
+          "type_confidence": 0.36,
+          "type_source": "heuristic",
+          "locator": {
+            "strategy": "",
+            "value": ""
+          }
+        },
+        {
+          "class": "Other",
+          "resource_id": "",
+          "text": "",
+          "content_desc": "",
+          "clickable": false,
+          "bounds": [
+            0,
+            0,
+            402,
+            874
+          ],
+          "type": "generic",
+          "type_confidence": 0.36,
+          "type_source": "heuristic",
+          "locator": {
+            "strategy": "",
+            "value": ""
+          }
+        },
+        {
+          "class": "Other",
+          "resource_id": "",
+          "text": "",
+          "content_desc": "",
+          "clickable": false,
+          "bounds": [
+            0,
+            62,
+            402,
+            874
+          ],
+          "type": "generic",
+          "type_confidence": 0.36,
+          "type_source": "heuristic",
+          "locator": {
+            "strategy": "",
+            "value": ""
+          }
+        },
+        {
+          "class": "Other",
+          "resource_id": "",
+          "text": "",
+          "content_desc": "",
+          "clickable": false,
+          "bounds": [
+            0,
+            62,
+            402,
+            874
+          ],
+          "type": "generic",
+          "type_confidence": 0.36,
+          "type_source": "heuristic",
+          "locator": {
+            "strategy": "",
+            "value": ""
+          }
+        },
+        {
+          "class": "Other",
+          "resource_id": "",
+          "text": "",
+          "content_desc": "",
+          "clickable": false,
+          "bounds": [
+            0,
+            62,
+            402,
+            874
+          ],
+          "type": "generic",
+          "type_confidence": 0.36,
+          "type_source": "heuristic",
+          "locator": {
+            "strategy": "",
+            "value": ""
+          }
+        },
+        {
+          "class": "Other",
+          "resource_id": "",
+          "text": "",
+          "content_desc": "",
+          "clickable": false,
+          "bounds": [
+            0,
+            62,
+            402,
+            874
+          ],
+          "type": "generic",
+          "type_confidence": 0.36,
+          "type_source": "heuristic",
+          "locator": {
+            "strategy": "",
+            "value": ""
+          }
+        },
+        {
+          "class": "Other",
+          "resource_id": "",
+          "text": "",
+          "content_desc": "",
+          "clickable": false,
+          "bounds": [
+            0,
+            62,
+            402,
+            874
+          ],
+          "type": "generic",
+          "type_confidence": 0.36,
+          "type_source": "heuristic",
+          "locator": {
+            "strategy": "",
+            "value": ""
+          }
+        },
+        {
+          "class": "Other",
+          "resource_id": "",
+          "text": "",
+          "content_desc": "auth.webSheet",
+          "clickable": false,
+          "bounds": [
+            0,
+            62,
+            402,
+            874
+          ],
+          "type": "generic",
+          "type_confidence": 0.23,
+          "type_source": "heuristic",
+          "locator": {
+            "strategy": "accessibility_id",
+            "value": "auth.webSheet"
+          }
+        },
+        {
+          "class": "NavigationBar",
+          "resource_id": "",
+          "text": "",
+          "content_desc": "Sign in",
+          "clickable": false,
+          "bounds": [
+            0,
+            78,
+            402,
+            132
+          ],
+          "type": "generic",
+          "type_confidence": 0.23,
+          "type_source": "heuristic",
+          "locator": {
+            "strategy": "accessibility_id",
+            "value": "Sign in"
+          }
+        },
+        {
+          "class": "Other",
+          "resource_id": "",
+          "text": "Cancel",
+          "content_desc": "auth.webCancel",
+          "clickable": false,
+          "bounds": [
+            20,
+            82,
+            97,
+            118
+          ],
+          "type": "generic",
+          "type_confidence": 0.19,
+          "type_source": "heuristic",
+          "locator": {
+            "strategy": "accessibility_id",
+            "value": "auth.webCancel"
+          }
+        },
+        {
+          "class": "Other",
+          "resource_id": "",
+          "text": "",
+          "content_desc": "",
+          "clickable": false,
+          "bounds": [
+            20,
+            82,
+            97,
+            118
+          ],
+          "type": "generic",
+          "type_confidence": 0.36,
+          "type_source": "heuristic",
+          "locator": {
+            "strategy": "",
+            "value": ""
+          }
+        },
+        {
+          "class": "Button",
+          "resource_id": "",
+          "text": "Cancel",
+          "content_desc": "auth.webCancel",
+          "clickable": true,
+          "bounds": [
+            20,
+            82,
+            97,
+            118
+          ],
+          "type": "button",
+          "type_confidence": 0.52,
+          "type_source": "heuristic",
+          "locator": {
+            "strategy": "accessibility_id",
+            "value": "auth.webCancel"
+          }
+        },
+        {
+          "class": "StaticText",
+          "resource_id": "",
+          "text": "Sign in",
+          "content_desc": "Sign in",
+          "clickable": false,
+          "bounds": [
+            174,
+            89,
+            228,
+            111
+          ],
+          "type": "text",
+          "type_confidence": 0.32,
+          "type_source": "heuristic",
+          "locator": {
+            "strategy": "accessibility_id",
+            "value": "Sign in"
+          }
+        },
+        {
+          "class": "Other",
+          "resource_id": "",
+          "text": "",
+          "content_desc": "",
+          "clickable": false,
+          "bounds": [
+            0,
+            62,
+            402,
+            874
+          ],
+          "type": "generic",
+          "type_confidence": 0.36,
+          "type_source": "heuristic",
+          "locator": {
+            "strategy": "",
+            "value": ""
+          }
+        },
+        {
+          "class": "Other",
+          "resource_id": "",
+          "text": "",
+          "content_desc": "",
+          "clickable": false,
+          "bounds": [
+            0,
+            62,
+            402,
+            874
+          ],
+          "type": "generic",
+          "type_confidence": 0.36,
+          "type_source": "heuristic",
+          "locator": {
+            "strategy": "",
+            "value": ""
+          }
+        },
+        {
+          "class": "Other",
+          "resource_id": "",
+          "text": "",
+          "content_desc": "",
+          "clickable": false,
+          "bounds": [
+            0,
+            62,
+            402,
+            874
+          ],
+          "type": "generic",
+          "type_confidence": 0.36,
+          "type_source": "heuristic",
+          "locator": {
+            "strategy": "",
+            "value": ""
+          }
+        },
+        {
+          "class": "Other",
+          "resource_id": "",
+          "text": "",
+          "content_desc": "",
+          "clickable": false,
+          "bounds": [
+            0,
+            62,
+            402,
+            874
+          ],
+          "type": "generic",
+          "type_confidence": 0.36,
+          "type_source": "heuristic",
+          "locator": {
+            "strategy": "",
+            "value": ""
+          }
+        },
+        {
+          "class": "WebView",
+          "resource_id": "",
+          "text": "",
+          "content_desc": "",
+          "clickable": false,
+          "bounds": [
+            0,
+            132,
+            402,
+            874
+          ],
+          "type": "webview",
+          "type_confidence": 0.55,
+          "type_source": "heuristic",
+          "locator": {
+            "strategy": "",
+            "value": ""
+          }
+        },
+        {
+          "class": "WebView",
+          "resource_id": "",
+          "text": "",
+          "content_desc": "",
+          "clickable": false,
+          "bounds": [
+            0,
+            132,
+            402,
+            874
+          ],
+          "type": "webview",
+          "type_confidence": 0.55,
+          "type_source": "heuristic",
+          "locator": {
+            "strategy": "",
+            "value": ""
+          }
+        },
+        {
+          "class": "Other",
+          "resource_id": "",
+          "text": "Vertical scroll bar, 1 page",
+          "content_desc": "Vertical scroll bar, 1 page",
+          "clickable": false,
+          "bounds": [
+            369,
+            160,
+            399,
+            812
+          ],
+          "type": "generic",
+          "type_confidence": 0.37,
+          "type_source": "heuristic",
+          "locator": {
+            "strategy": "accessibility_id",
+            "value": "Vertical scroll bar, 1 page"
+          }
+        },
+        {
+          "class": "Other",
+          "resource_id": "",
+          "text": "",
+          "content_desc": "",
+          "clickable": false,
+          "bounds": [
+            396,
+            808,
+            399,
+            815
+          ],
+          "type": "generic",
+          "type_confidence": 0.36,
+          "type_source": "heuristic",
+          "locator": {
+            "strategy": "",
+            "value": ""
+          }
+        },
+        {
+          "class": "Other",
+          "resource_id": "",
+          "text": "Horizontal scroll bar, 1 page",
+          "content_desc": "Horizontal scroll bar, 1 page",
+          "clickable": false,
+          "bounds": [
+            62,
+            841,
+            340,
+            871
+          ],
+          "type": "generic",
+          "type_confidence": 0.37,
+          "type_source": "heuristic",
+          "locator": {
+            "strategy": "accessibility_id",
+            "value": "Horizontal scroll bar, 1 page"
+          }
+        },
+        {
+          "class": "Other",
+          "resource_id": "",
+          "text": "",
+          "content_desc": "",
+          "clickable": false,
+          "bounds": [
+            336,
+            868,
+            343,
+            871
+          ],
+          "type": "generic",
+          "type_confidence": 0.36,
+          "type_source": "heuristic",
+          "locator": {
+            "strategy": "",
+            "value": ""
+          }
+        },
+        {
+          "class": "Other",
+          "resource_id": "",
+          "text": "Vertical scroll bar, 1 page",
+          "content_desc": "Vertical scroll bar, 1 page",
+          "clickable": false,
+          "bounds": [
+            369,
+            160,
+            399,
+            812
+          ],
+          "type": "generic",
+          "type_confidence": 0.37,
+          "type_source": "heuristic",
+          "locator": {
+            "strategy": "accessibility_id",
+            "value": "Vertical scroll bar, 1 page"
+          }
+        },
+        {
+          "class": "Other",
+          "resource_id": "",
+          "text": "",
+          "content_desc": "",
+          "clickable": false,
+          "bounds": [
+            396,
+            808,
+            399,
+            815
+          ],
+          "type": "generic",
+          "type_confidence": 0.36,
+          "type_source": "heuristic",
+          "locator": {
+            "strategy": "",
+            "value": ""
+          }
+        },
+        {
+          "class": "Other",
+          "resource_id": "",
+          "text": "Horizontal scroll bar, 1 page",
+          "content_desc": "Horizontal scroll bar, 1 page",
+          "clickable": false,
+          "bounds": [
+            62,
+            841,
+            340,
+            871
+          ],
+          "type": "generic",
+          "type_confidence": 0.37,
+          "type_source": "heuristic",
+          "locator": {
+            "strategy": "accessibility_id",
+            "value": "Horizontal scroll bar, 1 page"
+          }
+        },
+        {
+          "class": "Other",
+          "resource_id": "",
+          "text": "",
+          "content_desc": "",
+          "clickable": false,
+          "bounds": [
+            336,
+            868,
+            343,
+            871
+          ],
+          "type": "generic",
+          "type_confidence": 0.36,
+          "type_source": "heuristic",
+          "locator": {
+            "strategy": "",
+            "value": ""
+          }
+        }
+      ]
+    }
+  ],
+  "flows": [
+    {
+      "from": 1,
+      "tap": "Log in",
+      "to": 2
+    },
+    {
+      "from": 2,
+      "tap": "Cancel",
+      "to": 1
+    }
+  ]
+}
